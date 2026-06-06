@@ -1,0 +1,92 @@
+[
+  {
+    "doc_id": "easement_exception",
+    "source_path": "sample_inputs\\easement_exception.txt",
+    "raw_text": "Document Type: Easement Agreement\nInstrument: EAS-2018-0902\nRecorded: November 19, 2018\nOwner: Maple Ridge Developers LLP\nProperty: Private lane serving Lots 12 through 20, Maple Ridge Subdivision\n\nThe agreement grants a non-exclusive access easement over the private lane for ingress and\negress. The easement benefits Lot 17 and neighboring lots. Maintenance cost sharing language\nis partially illegible near the allocation percentage.\n",
+    "clean_text": "Document Type: Easement Agreement\nInstrument: EAS-2018-0902\nRecorded: November 19, 2018\nOwner: Maple Ridge Developers LLP\nProperty: Private lane serving Lots 12 through 20, Maple Ridge Subdivision\n\nThe agreement grants a non-exclusive access easement over the private lane for ingress and\negress. The easement benefits Lot 17 and neighboring lots. Maintenance cost sharing language\nis partially illegible near the allocation percentage.",
+    "structured": {
+      "property": "Private lane serving Lots 12 through 20, Maple Ridge Subdivision",
+      "owner": "Maple Ridge Developers LLP",
+      "recording_date": "November 19, 2018",
+      "instrument": "Easement Agreement",
+      "uncertainty_flags": [
+        "Potentially unclear source marker: illegible"
+      ]
+    },
+    "chunks": [
+      {
+        "id": "EASEXC-1",
+        "doc_id": "easement_exception",
+        "page": 1,
+        "text": "Document Type: Easement Agreement Instrument: EAS-2018-0902 Recorded: November 19, 2018 Owner: Maple Ridge Developers LLP Property: Private lane serving Lots 12 through 20, Maple Ridge Subdivision  The agreement grants a non-exclusive access easement over the private lane for ingress and egress. The easement benefits Lot 17 and neighboring lots. Maintenance cost sharing language is partially illegible near the allocation percentage.",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "doc_id": "mortgage_and_tax_notice",
+    "source_path": "sample_inputs\\mortgage_and_tax_notice.txt",
+    "raw_text": "Document Type: Mortgage and Municipal Tax Notice\nInstrument: MTG-2021-1188\nRecorded: July 02, 2021\nOwner: Neha Rao\nProperty: Lot 17, Maple Ridge Subdivision\nAmount: INR 22,00,000\n\nMortgage in favor of Horizon Cooperative Bank remains reflected in the index. A release is not\nvisible in the provided packet. Handwritten margin note says \"payoff requested 12/08\" but the\nbank acknowledgement is unclear.\n\nMunicipal tax notice for FY 2022-2023 shows unpaid balance of INR 18,400 as of 30 April 2023.\nThe notice relates to parcel Maple Ridge / Lot 17.\n",
+    "clean_text": "Document Type: Mortgage and Municipal Tax Notice\nInstrument: MTG-2021-1188\nRecorded: July 02, 2021\nOwner: Neha Rao\nProperty: Lot 17, Maple Ridge Subdivision\nAmount: INR 22,00,000\n\nMortgage in favor of Horizon Cooperative Bank remains reflected in the index. A release is not\nvisible in the provided packet. Handwritten margin note says \"payoff requested 12/08\" but the\nbank acknowledgement is unclear.\n\nMunicipal tax notice for FY 2022-2023 shows unpaid balance of INR 18,400 as of 30 April 2023.\nThe notice relates to parcel Maple Ridge / Lot 17.",
+    "structured": {
+      "property": "Lot 17, Maple Ridge Subdivision",
+      "owner": "Neha Rao",
+      "recording_date": "July 02, 2021",
+      "instrument": "Mortgage and Municipal Tax Notice",
+      "consideration": "INR 22,00,000",
+      "uncertainty_flags": [
+        "Potentially unclear source marker: unclear",
+        "Potentially unclear source marker: handwritten"
+      ]
+    },
+    "chunks": [
+      {
+        "id": "MORANDTAXNOT-1",
+        "doc_id": "mortgage_and_tax_notice",
+        "page": 1,
+        "text": "Document Type: Mortgage and Municipal Tax Notice Instrument: MTG-2021-1188 Recorded: July 02, 2021 Owner: Neha Rao Property: Lot 17, Maple Ridge Subdivision Amount: INR 22,00,000  Mortgage in favor of Horizon Cooperative Bank remains reflected in the index. A release is not visible in the provided packet. Handwritten margin note says \"payoff requested 12/08\" but the bank acknowledgement is unclear.",
+        "score": 0.0
+      },
+      {
+        "id": "MORANDTAXNOT-2",
+        "doc_id": "mortgage_and_tax_notice",
+        "page": 1,
+        "text": "Municipal tax notice for FY 2022-2023 shows unpaid balance of INR 18,400 as of 30 April 2023. The notice relates to parcel Maple Ridge / Lot 17.",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "doc_id": "noisy_deed_record",
+    "source_path": "sample_inputs\\noisy_deed_record.txt",
+    "raw_text": "Document Type: Warranty Deed\nInstrument: WD-2023-4419\nRecorded: March 14, 2023\nGrantor: Neha Rao\nGrantee: Arjun Mehta\nProperty: Lot 17, Maple Ridge Subdivision, Pune District\nConsideration: INR 58,00,000\n\nThis conveyance transfers all right, title, and interest in the premises described as Lot 17,\nMaple Ridge Subdivision. The legal description includes 0.42 Acre5 together with access over\nthe private lane shown on the subdivision map. No exception is stated other than public utility\neasements of record.\n\nThe notary block is partly smudged but the date appears to match the recording date.\n",
+    "clean_text": "Document Type: Warranty Deed\nInstrument: WD-2023-4419\nRecorded: March 14, 2023\nGrantor: Neha Rao\nGrantee: Arjun Mehta\nProperty: Lot 17, Maple Ridge Subdivision, Pune District\nConsideration: INR 58,00,000\n\nThis conveyance transfers all right, title, and interest in the premises described as Lot 17,\nMaple Ridge Subdivision. The legal description includes 0.42 Acres together with access over\nthe private lane shown on the subdivision map. No exception is stated other than public utility\neasements of record.\n\nThe notary block is partly smudged but the date appears to match the recording date.",
+    "structured": {
+      "property": "Lot 17, Maple Ridge Subdivision, Pune District",
+      "owner": "Neha Rao",
+      "buyer": "Arjun Mehta",
+      "recording_date": "March 14, 2023",
+      "instrument": "Warranty Deed",
+      "consideration": "INR 58,00,000",
+      "uncertainty_flags": [
+        "Potentially unclear source marker: smudged"
+      ]
+    },
+    "chunks": [
+      {
+        "id": "NOIDEEREC-1",
+        "doc_id": "noisy_deed_record",
+        "page": 1,
+        "text": "Document Type: Warranty Deed Instrument: WD-2023-4419 Recorded: March 14, 2023 Grantor: Neha Rao Grantee: Arjun Mehta Property: Lot 17, Maple Ridge Subdivision, Pune District Consideration: INR 58,00,000  This conveyance transfers all right, title, and interest in the premises described as Lot 17, Maple Ridge Subdivision. The legal description includes 0.42 Acres together with access over the private lane shown on the subdivision map.",
+        "score": 0.0
+      },
+      {
+        "id": "NOIDEEREC-2",
+        "doc_id": "noisy_deed_record",
+        "page": 1,
+        "text": "No exception is stated other than public utility easements of record. The notary block is partly smudged but the date appears to match the recording date.",
+        "score": 0.0
+      }
+    ]
+  }
+]

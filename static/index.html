@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ambitio | Intelligence</title>
+    <!-- Elegant Scale Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚖️</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+    <div class="background-elements">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">AMBITIO<span class="logo-dot">.</span></div>
+        <div class="nav-links">
+            <a href="#" class="active" data-page="drafting">Drafting</a>
+            <a href="#" data-page="knowledge">Knowledge</a>
+            <a href="#" data-page="settings">Settings</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        
+        <!-- DRAFTING PAGE -->
+        <div id="page-drafting" class="page-view active">
+            <header class="page-header">
+                <h1>Grounded Legal Drafting</h1>
+                <p>Ingest messy documents, retrieve grounded evidence, and learn from operator edits.</p>
+            </header>
+
+            <section class="card upload-section">
+                <div class="section-title">
+                    <h2>1. Source Ingestion</h2>
+                </div>
+                <div class="upload-area" id="drop-zone">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+                    <p>Drag and drop legal files here</p>
+                    <span>or</span>
+                    <button class="btn btn-secondary" onclick="document.getElementById('file-input').click()">Browse Files</button>
+                    <input type="file" id="file-input" multiple accept=".txt,.pdf" style="display: none;">
+                </div>
+                <div id="upload-status" class="status-container"></div>
+                <div id="extracted-fields" class="extracted-fields-container hidden"></div>
+            </section>
+
+            <section class="card draft-section">
+                <div class="section-title">
+                    <h2>2. AI Generation</h2>
+                    <button id="generate-btn" class="btn btn-primary" disabled>Generate Draft</button>
+                </div>
+                <div id="draft-container" class="draft-container hidden">
+                    <div class="tabs">
+                        <button class="tab active" data-target="preview-tab">Preview</button>
+                        <button class="tab" data-target="edit-tab">Operator Edit</button>
+                    </div>
+                    
+                    <div id="preview-tab" class="tab-content active markdown-body"></div>
+                    
+                    <div id="edit-tab" class="tab-content">
+                        <textarea id="edit-textarea" class="editor-textarea"></textarea>
+                        <div class="action-bar">
+                            <button id="learn-btn" class="btn btn-accent">Learn from Edits</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- KNOWLEDGE PAGE -->
+        <div id="page-knowledge" class="page-view hidden">
+            <header class="page-header">
+                <h1>Learned Intelligence</h1>
+                <p>Reusable patterns and rules extracted directly from operator edits.</p>
+            </header>
+            <section class="card">
+                <div class="section-title">
+                    <h2>System Preferences</h2>
+                </div>
+                <div id="knowledge-content" class="knowledge-content">
+                    <p class="text-muted">No rules learned yet. Edit a draft to extract reusable knowledge.</p>
+                </div>
+            </section>
+        </div>
+
+        <!-- SETTINGS PAGE -->
+        <div id="page-settings" class="page-view hidden">
+            <header class="page-header">
+                <h1>System Settings</h1>
+                <p>Configure pipeline parameters and generation constraints.</p>
+            </header>
+            <section class="card">
+                <div class="settings-group">
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <h3>Strict Grounding Mode</h3>
+                            <p>Prevent generation if supporting citations cannot be retrieved.</p>
+                        </div>
+                        <label class="switch"><input type="checkbox" checked><span class="slider round"></span></label>
+                    </div>
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <h3>Auto-apply Learned Rules</h3>
+                            <p>Automatically rewrite drafts using operator preferences.</p>
+                        </div>
+                        <label class="switch"><input type="checkbox" checked><span class="slider round"></span></label>
+                    </div>
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <h3>LLM Engine</h3>
+                            <p>Model used for draft generation.</p>
+                        </div>
+                        <select class="settings-select">
+                            <option>Gemini 1.5 Pro</option>
+                            <option>Gemini 1.5 Flash</option>
+                            <option>Ambitio Fine-tuned Model</option>
+                        </select>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
